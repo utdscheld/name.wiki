@@ -29,5 +29,7 @@
 
 ## J Instructions
 
+| Instruction Name | Assembler Status | Emulator Status | Notes |
+| -------- | ------- | ------- | ------- |
 | j | :white_check_mark: | :white_check_mark: | |
 | jal | :white_check_mark: | :white_check_mark: | |
