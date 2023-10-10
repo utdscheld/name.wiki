@@ -7,6 +7,9 @@
 | sll | :white_check_mark: | :white_check_mark: | |
 | srl | :white_check_mark: | :white_check_mark: | |
 | xor | :white_check_mark: | :white_check_mark: | |
+| or | | :white_check_mark: | Implemented in [unmerged branch](https://github.com/utdscheld/name/tree/more-instructions) |
+| nor | | :white_check_mark: | Implemented in [unmerged branch](https://github.com/utdscheld/name/tree/more-instructions) |
+| slt | | :white_check_mark: | Implemented in [unmerged branch](https://github.com/utdscheld/name/tree/more-instructions) |
 
 ## I Instructions
 
@@ -26,6 +29,7 @@
 | sc | :white_check_mark: | :white_check_mark: | |
 | beq | :white_check_mark: | :white_check_mark: | |
 | bne | :white_check_mark: | :white_check_mark: | |
+| slti | | :white_check_mark: | Implemented in [unmerged branch](https://github.com/utdscheld/name/tree/more-instructions) |
 
 ## J Instructions
 
