@@ -7,10 +7,10 @@
 | sll | :white_check_mark: | :white_check_mark: | |
 | srl | :white_check_mark: | :white_check_mark: | |
 | xor | :white_check_mark: | :white_check_mark: | |
-| or | | :white_check_mark: | |
-| nor | | :white_check_mark: | |
-| slt | | :white_check_mark: | |
-| jr | | | |
+| or | In [unmerged branch](https://github.com/utdscheld/name/tree/fibonacci_support) | :white_check_mark: | |
+| nor | In [unmerged branch](https://github.com/utdscheld/name/tree/fibonacci_support) | :white_check_mark: | |
+| slt | In [unmerged branch](https://github.com/utdscheld/name/tree/fibonacci_support) | :white_check_mark: | |
+| jr | In [unmerged branch](https://github.com/utdscheld/name/tree/fibonacci_support) | | |
 
 ## I Instructions
 
@@ -30,8 +30,8 @@
 | sc | :white_check_mark: | :white_check_mark: | |
 | beq | :white_check_mark: | :white_check_mark: | |
 | bne | :white_check_mark: | :white_check_mark: | |
-| slti | | :white_check_mark: | |
-| addi | | | |
+| slti | In [unmerged branch](https://github.com/utdscheld/name/tree/fibonacci_support) | :white_check_mark: | |
+| addi | In [unmerged branch](https://github.com/utdscheld/name/tree/fibonacci_support) | | |
 
 ## J Instructions
 
