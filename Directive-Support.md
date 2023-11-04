@@ -7,7 +7,7 @@ These directives are put into effect **before** parsing occurs
 | Directive Name | Implementation Status | Notes |
 | -------- | ------- | ------- |
 | eqv | :white_check_mark: | | 
-| include | | |
+| include | :white_check_mark: | |
 | macro | :white_check_mark: | |
 
 # Assembler Directives
