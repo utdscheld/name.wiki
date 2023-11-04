@@ -43,6 +43,7 @@
 ## Pseudo-instructions
 
 | Instruction Name | Assembler Status | Emulator Status | Notes |
+| -------- | ------- | ------- | ------- |
 | la | | | |
 | li | | | |
 | bgtz | | | |
