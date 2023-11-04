@@ -10,6 +10,7 @@
 | or | | :white_check_mark: | |
 | nor | | :white_check_mark: | |
 | slt | | :white_check_mark: | |
+| jr | | | |
 
 ## I Instructions
 
@@ -30,6 +31,7 @@
 | beq | :white_check_mark: | :white_check_mark: | |
 | bne | :white_check_mark: | :white_check_mark: | |
 | slti | | :white_check_mark: | |
+| addi | | | |
 
 ## J Instructions
 
@@ -37,3 +39,11 @@
 | -------- | ------- | ------- | ------- |
 | j | :white_check_mark: | :white_check_mark: | |
 | jal | :white_check_mark: | :white_check_mark: | |
+
+## Pseudo-instructions
+
+| Instruction Name | Assembler Status | Emulator Status | Notes |
+| la | | | |
+| li | | | |
+| bgtz | | | |
+| syscall | | | Not a pseudo-instruction but didn't know where else to put it |
