@@ -23,6 +23,32 @@ These are the significant connections:
 
 # How does the Assembler work?
 
+The Assembler is split into three major phases:
+
+### Preprocessing
+
+In the preprocessing phase, we directly modify the source code that we receive via the input file. It's important to notice that this happens **before** the program is parsed into an [abstract syntax tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) and processed that way. Some things the preprocessor does:
+
+- Strip comments
+- Filter empty lines
+- `.equiv` and `.macro` resolution
+
+In the future, the preprocessor should also convert labels and non-decimal literals to decimal literals so that the parser may be simplified.
+
+### Parsing
+
+Parsing is a fairly complex topic in general, hence our decision to use the [pest parser](https://pest.rs/). This is a program that, given an input stream and a language grammar, will return an "abstract syntax tree" representation of the original program. An AST is a data structure that encodes the meaning of the input program in a way that is easier to deal with than raw text. Pest technically returns a CST (Concrete Syntax Tree), which is a data structure containing exactly what the input program said, but the difference for assembly code is negligible.
+
+Here is pest's [JSON Parsing Example](https://pest.rs/book/examples/json.html), which should help you understand how the system works.
+
+### Generation
+
+Generation is arguably the most complex phase due to how many different things can happen at any point in the program. This section of the assembler is fairly ad-hoc, but we've tried to keep it simple enough for a single maintainer to modify. 
+
+The idea is that we iterate through the CST provided by Pest, where each item in the CST is an instruction to generate code for. Each instruction is matched with either an R-, I-, or J-type instruction and then dispatched to an R-, I-, or J-type code generator. These functions (`assemble_r`, `assemble_i`, `assemble_j`) implement what you likely practiced in Computer Architecture when you were asked to convert an instruction into binary.
+
+Once the instruction has been assembled into a 32-bit number, it is dumped into an ELF file. After all instructions have been processed, the ELF file is closed and can then be passed to the Emulator.
+
 # How does the Emulator work?
 
 # How does the Extension work?
