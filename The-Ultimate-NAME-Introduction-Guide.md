@@ -56,7 +56,18 @@ Refer [here](https://github.com/utdscheld/name/wiki/name%E2%80%90emu-inner-worki
 
 The extension acts as the included user front end for NAME. It should be noted that the Assembler and Emulator are functional without it, but the extension makes it easier to work on assembly programs using them.
 
-The extension uses the DAP ([Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol//)) to speak to the NAME emulator. 
+The extension includes the 'Start Emulator' command to start name-emu. This listens on port 63321 on localhost. 
+The extension uses the DAP ([Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol//)) to speak to the NAME emulator.
+When the user presses f5 on a file, it sends information about that file to the name-emulator through the DAP.
+
+### How to add 
+
+### Code Smell
+The extension includes a command to start the emulator.
+* Ideally, this should be run when f5 is pressed.
+    * We had problems getting this to work
+    * We were unable to get VSCode to wait after running the commands to start the assembler and emulator
+    * This results in the extension trying to connect to the emulator's DAP port before it is running
 
 # How do I update the assembly parser in the Assembler?
 
