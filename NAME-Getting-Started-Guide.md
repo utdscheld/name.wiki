@@ -10,6 +10,55 @@ This guide will Focus on setting up NAME using the VSCode extension
 Eventually, we plan on submitting the NAME extension to the VSCode extension store so that user's can easily install it with a 1-click install. As our project is still in development, it is currently necessary to build the extension from source. This guide will explain how to do that.
 
 ## Prerequisites
+* VSCode
+    * Follow the instructions [here](https://code.visualstudio.com/download) or download through your preferred package manager
 * Node-JS
     * Our recommended method for installing NodeJS is through a package manager.
-    *  Official instructions are provided [here](https://nodejs.org/en/download/package-manager)
+    * Official instructions are provided [here](https://nodejs.org/en/download/package-manager)
+    * If you prefer an installer, or use a Mac, you can follow the instructions [here](https://nodejs.org/en/download)
+* Rust
+    * Follow the instructions [here](https://www.rust-lang.org/tools/install)
+    * **NOTE:** You must restart VSCode and any active terminals in order for the installation to take effect.
+    * Try to type "cargo" in a terminal, if you get a help page with a list of commands, Rust has been installed correctly
+* Optional: A GNU Mips Assembler
+    * This is helpful for creation of ELF files during development.
+    * It is not strictly necessary to run MIPS programs
+    * **NOTE: More info is needed here**
+
+After installing all of these prerequisites, restart VSCode and any active terminals
+
+## Cloning the Repository
+* There are many ways to clone a repository, if you have no experience with Git it is recommended for you to use [Github Desktop](https://desktop.github.com/)
+    * This section of the guide will focus on using GitHub Desktop, though command line git will also work if you are more comfortable with that.
+
+## Setting up the extension
+
+### 1. Open up name-ext in VSCode
+* Navigate to where you have cloned NAME onto your system
+* Open up the name-ext directory into a new VSCode window
+* If you do not have a terminal open within VSCode
+    * At the top of your VSCode window, click on the Terminal button in the navigation bar
+    * ![image](https://github.com/utdscheld/name/assets/44857103/936f2072-b2b8-41d4-8f0b-66125abcb7d7)
+
+### 2. Install the NPM packages
+* Open the terminal in your name-ext vscode window and type in `npm install`
+
+### 3. Start the extension development window
+* Navigate to name-ext > src > extension.ts in your VSCode editor
+    * It should look like this
+        * ![image](https://github.com/utdscheld/name/assets/44857103/b3ec1a7a-ad2e-4fc3-a468-09ea2f307524)
+    * In the terminal, type in 'npm run watch' to compile the extension and watch for changes
+        * You should see this message appear in your terminal
+            > [watch] build finished, watching for changes...
+    * Click into the extension.ts window and press f5
+        * This will open the "Extension Development Host" window
+        * The extension will be active within only this window
+
+### 4. Open a mips file in the extension development window
+* If you are just testing the extension, there are sample mips files available under mips-as/.artifacts
+
+### 5. Start the Emulator
+* Press `ctrl` + `shift` + `p` to open the command pallet
+* Type in, 'Start Emulator' and press enter to start the emulator
+
+### 6. 
