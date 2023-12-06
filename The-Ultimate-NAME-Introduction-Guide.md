@@ -50,12 +50,13 @@ The idea is that we iterate through the CST provided by Pest, where each item in
 Once the instruction has been assembled into a 32-bit number, it is dumped into an ELF file. After all instructions have been processed, the ELF file is closed and can then be passed to the Emulator.
 
 # How does the Emulator work?
+Refer [here](https://github.com/utdscheld/name/wiki/name%E2%80%90emu-inner-workings)
 
 # How does the Extension work?
 
 The extension acts as the included user front end for NAME. It should be noted that the Assembler and Emulator are functional without it, but the extension makes it easier to work on assembly programs using them.
 
-The extension uses the DAP ([Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol//)) 
+The extension uses the DAP ([Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol//)) to speak to the NAME emulator. 
 
 # How do I update the assembly parser in the Assembler?
 
