@@ -55,6 +55,8 @@ Once the instruction has been assembled into a 32-bit number, it is dumped into 
 
 The extension acts as the included user front end for NAME. It should be noted that the Assembler and Emulator are functional without it, but the extension makes it easier to work on assembly programs using them.
 
+The extension uses the DAP ([Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol//)) 
+
 # How do I update the assembly parser in the Assembler?
 
 # How do I implement a syscall in the Emulator/Extension?
