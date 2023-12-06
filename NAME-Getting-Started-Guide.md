@@ -57,8 +57,17 @@ After installing all of these prerequisites, restart VSCode and any active termi
 ### 4. Open a mips file in the extension development window
 * If you are just testing the extension, there are sample mips files available under mips-as/.artifacts
 
-### 5. Start the Emulator
+### 5. **IMPORTANT:** Specify the path of the NAME directory on your machine
+* This is done in the name-ext settings in the extension development host window
+* This is the directory of the project you cloned from GitHub
+* It should contain, name-as, name-emu, name-ext, and name-fmt
+* ![image](https://github.com/utdscheld/name/assets/44857103/78f484bf-7d3d-4e9d-a413-265097aa8b65)
+
+### 6. Start the Emulator
 * Press `ctrl` + `shift` + `p` to open the command pallet
 * Type in, 'Start Emulator' and press enter to start the emulator
+* Common errors
+    * Your path is not set correctly, refer to step 5
+    
 
-### 6. 
+
