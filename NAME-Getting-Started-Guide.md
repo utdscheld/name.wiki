@@ -70,10 +70,12 @@ After installing all of these prerequisites, restart VSCode and any active termi
 * Type in, 'Start Emulator' and press enter to start the emulator
 * You should see something similar to the message below in your terminal when it is done
     > Running `target/debug/name 63321 ....
-
 * Common errors
     * Your path is not set correctly, refer to step 5
 
+### 7. Finally, debug your asm file!
+* In the extension development host window, click into your .asm file and press f5
+* The registers pane should appear on the left, and you now have the ability to step through your mips program and run it
 
 
 
