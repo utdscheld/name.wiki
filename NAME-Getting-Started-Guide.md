@@ -50,6 +50,8 @@ After installing all of these prerequisites, restart VSCode and any active termi
     * In the terminal, type in 'npm run watch' to compile the extension and watch for changes
         * You should see this message appear in your terminal
             > [watch] build finished, watching for changes...
+        * If you don't get the above response, and instead get a bunch of errors, you are likely in the wrong directory
+            * Refer to the first bullet point of step 3 above
     * Click into the extension.ts window and press f5
         * This will open the "Extension Development Host" window
         * The extension will be active within only this window
@@ -66,8 +68,12 @@ After installing all of these prerequisites, restart VSCode and any active termi
 ### 6. Start the Emulator
 * Press `ctrl` + `shift` + `p` to open the command pallet
 * Type in, 'Start Emulator' and press enter to start the emulator
+* You should see something similar to the message below in your terminal when it is done
+    > Running `target/debug/name 63321 ....
+
 * Common errors
     * Your path is not set correctly, refer to step 5
-    
+
+
 
 
