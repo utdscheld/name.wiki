@@ -86,11 +86,15 @@ If you want to run the NAME assembler and emulator independently, follow this pa
 ### How to run the NAME assembler
 * Navigate to the name-as directory
 * Compile name-as using `cargo build --release'
-* Run with `cargo run <configfile.toml> <assemblyFile.asm> <objectFileName.o> -l`
+* Run with `cargo run <configFileIn.toml> <assemblyFileIn.asm> <objectFileNameOut.o> -l`
     * This program requires 3 inputs, shown in brackets <> above
+        * An abbreviated list of these arguments is provided when you run `cargo run` with no arguments
+        * In the place of <configFile.toml>, place the path to a config file for the assembler
+            * A default config file exists at name-as/configs/default.toml
+        * In the place of <assemblyFile.asm>, place the path of the MIPS assembly file you want to assemble
+        * In the place of <objectFileNameOut.o>, place the path and name to the object file you with to output
     * The "-l" argument is optional and tells the assembler to produce a line-info file when run
         * Note that this line-info file is REQUIRED by name-emu, so if you are using the assembler with the intention of passing the assembled file to the name emulator, you will want to use this option
-
 
 
 
