@@ -78,4 +78,16 @@ After installing all of these prerequisites, restart VSCode and any active termi
 * The registers pane should appear on the left, and you now have the ability to step through your mips program and run it
 
 
+---------
+
+# How to use NAME through the command line
+If you want to run the NAME assembler and emulator independently, follow this part of the guide
+
+### How to run the NAME assembler
+* Navigate to the name-as directory
+* Compile name-as using `cargo build --release'
+* Run with `cargo run <configfile.toml> <assemblyFile.asm> <objectFileName.o> -l`
+
+
+
 
