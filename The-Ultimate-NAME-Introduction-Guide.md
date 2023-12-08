@@ -60,6 +60,7 @@ The extension acts as the included user front end for NAME. It should be noted t
 * Commands can be run by typing in the name of the command in the command pallet
     * This is accessed by pressing `ctrl` + `shift` + `p`
 * The extension includes the 'Start Emulator' command to start name-emu. This program contains a DAP server that listens on port 63321 on localhost.
+    * This command works by echoing the commands necessary to build and run the assembler and the emulator to the terminal
 * More commands can be added to perform other tasks such as opening a bitmap display window when that is created
 
 ### Debugging a MIPS program
@@ -69,7 +70,8 @@ The extension uses the DAP ([Debug Adapter Protocol](https://microsoft.github.io
 When the user presses f5 on a file, it sends information about that file to the name-emulator through the DAP.
 
 ### How the DAP client works
-The DAP client gets connected 
+* The DAP client connects to the DAP server in name-emu when DebugAdapterServer() is called.
+* This function is called within NameDebugAdapterServerDescriptorFactory(), which is a part of extension.ts
 
 ### Code Smell
 The extension includes a command to start the emulator.
@@ -85,3 +87,7 @@ The extension includes a command to start the emulator.
 # How do I add a feature to the debugger?
 
 # How do I push to the VSCode Extension store?
+Publishing an extension to the VSCode extension store is simple
+
+* If you want to simply package an extension without publishing it to the store for everyone to see, (follow this guide)[https://code.visualstudio.com/api/working-with-extensions/publishing-extension#packaging-extensions]
+* If you want to publish an extension to the store, (follow this guide)[https://code.visualstudio.com/api/working-with-extensions/publishing-extension]
