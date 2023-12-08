@@ -89,5 +89,5 @@ The extension includes a command to start the emulator.
 # How do I push to the VSCode Extension store?
 Publishing an extension to the VSCode extension store is simple
 
-* If you want to simply package an extension without publishing it to the store for everyone to see, (follow this guide)[https://code.visualstudio.com/api/working-with-extensions/publishing-extension#packaging-extensions]
-* If you want to publish an extension to the store, (follow this guide)[https://code.visualstudio.com/api/working-with-extensions/publishing-extension]
+* If you want to simply package an extension without publishing it to the store for everyone to see, [follow this guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#packaging-extensions)
+* If you want to publish an extension to the store, [follow this guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
