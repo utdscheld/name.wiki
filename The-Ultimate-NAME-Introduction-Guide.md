@@ -77,8 +77,12 @@ When the user presses f5 on a file, it sends information about that file to the 
 The extension includes a command to start the emulator.
 * Ideally, this should be run when f5 is pressed.
     * We had problems getting this to work
-    * We were unable to get VSCode to wait after running the commands to start the assembler and emulator
-    * This results in the extension trying to connect to the emulator's DAP port before it is running
+        * The time it takes the name emulator to run depends on many factors, therefore adding a hard-coded wait timer that starts the debugging is unreliable
+        * If we make the wait too long, we make the extension feel clunky to use, if we make it too short, we run the risk of trying to connect to the emulator before it is ready
+            * Because of this, we have left the decision up to the user
+    * Our current solution is to include 2 commands
+        * The Start Emulator and Begin Debugging command starts the emulator, then waits 6 seconds before then starting debugging
+        * The Start Emulator just starts the emulator, debugging still needs to be started manually
 
 # How do I update the assembly parser in the Assembler?
 
