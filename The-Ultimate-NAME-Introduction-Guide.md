@@ -56,11 +56,20 @@ Refer [here](https://github.com/utdscheld/name/wiki/name%E2%80%90emu-inner-worki
 
 The extension acts as the included user front end for NAME. It should be noted that the Assembler and Emulator are functional without it, but the extension makes it easier to work on assembly programs using them.
 
-The extension includes the 'Start Emulator' command to start name-emu. This listens on port 63321 on localhost. 
+### Commands
+* Commands can be run by typing in the name of the command in the command pallet
+    * This is accessed by pressing `ctrl` + `shift` + `p`
+* The extension includes the 'Start Emulator' command to start name-emu. This program contains a DAP server that listens on port 63321 on localhost.
+* More commands can be added to perform other tasks such as opening a bitmap display window when that is created
+
+### Debugging a MIPS program
+* After the 'Start Emulator' command has been run, the user can press f5 to start debugging the currently opened MIPS assembly file
+
 The extension uses the DAP ([Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol//)) to speak to the NAME emulator.
 When the user presses f5 on a file, it sends information about that file to the name-emulator through the DAP.
 
-### How to add 
+### How the DAP client works
+The DAP client gets connected 
 
 ### Code Smell
 The extension includes a command to start the emulator.
