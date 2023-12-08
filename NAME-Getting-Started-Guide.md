@@ -87,6 +87,10 @@ If you want to run the NAME assembler and emulator independently, follow this pa
 * Navigate to the name-as directory
 * Compile name-as using `cargo build --release'
 * Run with `cargo run <configfile.toml> <assemblyFile.asm> <objectFileName.o> -l`
+    * This program requires 3 inputs, shown in brackets <> above
+    * The "-l" argument is optional and tells the assembler to produce a line-info file when run
+        * Note that this line-info file is REQUIRED by name-emu, so if you are using the assembler with the intention of passing the assembled file to the name emulator, you will want to use this option
+
 
 
 
